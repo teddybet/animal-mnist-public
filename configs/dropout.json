@@ -1,0 +1,26 @@
+[
+    {
+        "experiment_id": "REG-001",
+        "architecture": "BaselineCNN",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "REG-002",
+        "architecture": "BaselineCNN",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.5,
+        "weight_decay": 0.0,
+        "seed": 42
+    }
+]

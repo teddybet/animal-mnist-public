@@ -1,0 +1,44 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Trained model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local datasets
+data/
+datasets/
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Dataset-derived example images
+figures/data_augmentation_examples.*
+figures/robustness_brightness_examples.*
+figures/robustness_gaussian_noise_examples.*
+figures/robustness_rotation_examples.*

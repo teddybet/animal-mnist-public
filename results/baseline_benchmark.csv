@@ -1,0 +1,2 @@
+parameters,parameter_size_mib,benchmark_warmup,benchmark_repetitions,batch_1_latency_ms,batch_1_throughput,batch_1_peak_extra_memory_mib,batch_64_latency_ms,batch_64_throughput,batch_64_peak_extra_memory_mib,experiment_id,architecture,gpu
+421642,1.6084365844726562,50,200,0.670724159999736,1490.925867349692,0.19140625,0.7685606500012909,83272.54329231207,12.25,BASE-VERIFY-001,BaselineCNN,Tesla T4

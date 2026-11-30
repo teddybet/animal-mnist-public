@@ -1,0 +1,101 @@
+[
+    {
+        "experiment_id": "OPT-001",
+        "architecture": "BaselineCNN",
+        "optimizer": "Adam",
+        "learning_rate": 0.0001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "OPT-003",
+        "architecture": "BaselineCNN",
+        "optimizer": "Adam",
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "OPT-004",
+        "architecture": "BaselineCNN",
+        "optimizer": "AdamW",
+        "learning_rate": 0.0001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "OPT-005",
+        "architecture": "BaselineCNN",
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "OPT-006",
+        "architecture": "BaselineCNN",
+        "optimizer": "AdamW",
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42
+    },
+    {
+        "experiment_id": "OPT-007",
+        "architecture": "BaselineCNN",
+        "optimizer": "SGD",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42,
+        "momentum": 0.9
+    },
+    {
+        "experiment_id": "OPT-008",
+        "architecture": "BaselineCNN",
+        "optimizer": "SGD",
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42,
+        "momentum": 0.9
+    },
+    {
+        "experiment_id": "OPT-009",
+        "architecture": "BaselineCNN",
+        "optimizer": "SGD",
+        "learning_rate": 0.1,
+        "batch_size": 64,
+        "max_epochs": 30,
+        "patience": 6,
+        "dropout": 0.3,
+        "weight_decay": 0.0,
+        "seed": 42,
+        "momentum": 0.9
+    }
+]

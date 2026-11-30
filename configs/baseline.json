@@ -1,0 +1,12 @@
+{
+    "experiment_id": "BASE-001",
+    "architecture": "BaselineCNN",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "max_epochs": 30,
+    "patience": 6,
+    "dropout": 0.3,
+    "weight_decay": 0.0,
+    "seed": 42
+}

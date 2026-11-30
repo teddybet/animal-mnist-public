@@ -1,0 +1,2 @@
+parameters,parameter_size_mib,benchmark_warmup,benchmark_repetitions,batch_1_latency_ms,batch_1_throughput,batch_1_peak_extra_memory_mib,batch_64_latency_ms,batch_64_throughput,batch_64_peak_extra_memory_mib,experiment_id,architecture,gpu
+467818,1.7845840454101562,50,200,0.5034156650003752,1986.4300408674308,0.48681640625,1.1521954349996122,55546.1322410304,12.2548828125,ARCH-001,DeeperCNN,Tesla T4

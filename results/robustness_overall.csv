@@ -1,0 +1,3 @@
+model,mean_corruption_accuracy,mean_corruption_f1,mean_corruption_retention
+Improved CNN,0.7525520833333333,0.7375344926634715,77.28391099700471
+Original CNN,0.7869270833333334,0.7868680278940671,81.65261565067013

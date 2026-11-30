@@ -1,0 +1,6 @@
+training_fraction,training_samples,samples_per_class,number_of_classes,subset_seed
+0.1,720,72,10,42
+0.25,1800,180,10,42
+0.5,3600,360,10,42
+0.75,5400,540,10,42
+1.0,7200,720,10,42

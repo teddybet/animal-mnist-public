@@ -1,0 +1,11 @@
+{
+    "number_of_seeds": 5,
+    "mean_improvement_pp": 1.4700000000000002,
+    "std_improvement_pp": 0.13509256086106225,
+    "ci95_lower_pp": 1.302260430753668,
+    "ci95_upper_pp": 1.6377395692463323,
+    "t_statistic": 24.331613124909744,
+    "p_value": 1.692750404004549e-05,
+    "sign_test_p_value": 0.0625,
+    "improved_model_wins": 5
+}

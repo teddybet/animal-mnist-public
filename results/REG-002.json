@@ -1,0 +1,31 @@
+{
+    "experiment_id": "REG-002",
+    "architecture": "BaselineCNN",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "max_epochs": 30,
+    "patience": 6,
+    "dropout": 0.5,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "dataset_version": "0.5.5",
+    "pytorch_version": "2.14.1+cu130",
+    "gpu": "Tesla T4",
+    "parameters": 421642,
+    "training_samples": 7200,
+    "best_epoch": 26,
+    "epochs_completed": 30,
+    "training_time_seconds": 12.766472776999763,
+    "train_accuracy": 0.9979166666666667,
+    "validation_accuracy": 0.95625,
+    "train_loss": 0.011111401737830925,
+    "validation_loss": 0.13572750195860864,
+    "generalization_gap": 0.04166666666666663,
+    "validation_precision": 0.9566820510633892,
+    "validation_recall": 0.95625,
+    "validation_f1": 0.9561117861111684,
+    "verified_dropout": [
+        0.5
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "number_of_seeds": 5,
+    "mean_difference_pp": 1.3249999999999984,
+    "std_difference_pp": 0.6287388169979671,
+    "ci95_lower_pp": 0.5443176466603964,
+    "ci95_upper_pp": 2.1056823533396005,
+    "t_statistic": 4.712274779428478,
+    "degrees_of_freedom": 4,
+    "paired_t_test_p_value": 0.00922414085602807,
+    "cohens_dz": 2.107393347091981,
+    "exact_sign_test_p_value": 0.0625,
+    "improved_model_wins": 5
+}
